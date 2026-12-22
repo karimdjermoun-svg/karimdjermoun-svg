@@ -28,6 +28,16 @@ All five MCP servers are published on npm and listed on the official MCP Registr
 }
 ```
 
+## Live Research & Free Browser Tools
+
+| Venture | 2026 Primary Research Benchmark | Free Browser Utilities |
+| :--- | :--- | :--- |
+| **VeriSBOM** | [OSS CRA Readiness](https://verisbom.com/benchmarks/oss-cra-readiness) *(75 OSS repos: only 9.3% ship SBOM release assets)* | [CRA Classifier](https://verisbom.com/tools/cra-classifier) · [OpenVEX Generator](https://verisbom.com/tools/openvex-generator) |
+| **DMARCPulse** | [DMARC Adoption Index](https://getdmarcpulse.com/benchmarks/dmarc-adoption) *(75 domains: 78.7% `p=reject`, 56.0% BIMI)* | [SPF Lookup Counter](https://getdmarcpulse.com/tools/spf-lookup-counter) · [DMARC Rollout Builder](https://getdmarcpulse.com/tools/dmarc-rollout-builder) |
+| **EAAPulse** | [EU E-Commerce EAA Index](https://eaapulse.com/benchmarks/eu-ecommerce-eaa-index) *(52 EU stores: 73.4 avg score, 28.8% missing alt)* | [EAA Applicability](https://eaapulse.com/tools/eaa-applicability) · [WCAG Contrast Audit](https://eaapulse.com/tools/wcag-contrast-audit) |
+| **ScriptVouch** | [PCI 6.4.3 SRI Index](https://scriptvouch.com/benchmarks/pci-6-4-3-sri-index) *(53 domains: 69.8% CSP, only 5.7% SRI)* | [CSP Generator](https://scriptvouch.com/tools/csp-generator) · [PCI 6.4.3 Inventory CSV](https://scriptvouch.com/tools/pci-643-inventory-csv) |
+| **SignetRoom** | [B2B Trust Center Index](https://signetroom.com/benchmarks/b2b-trust-center-index) *(75 B2B SaaS: 62.7% Trust Centers, 69.3% `security.txt`)* | [`security.txt` Generator](https://signetroom.com/tools/security-txt-generator) · [Subprocessor Diff](https://signetroom.com/tools/subprocessor-diff) |
+
 ## License
 
 All CLI, GitHub Action, and MCP server repositories listed above are released under the **MIT License**.
