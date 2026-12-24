@@ -50,3 +50,12 @@ All five MCP servers are published on npm and listed on the official MCP Registr
 ## License
 
 All CLI, GitHub Action, and MCP server repositories listed above are released under the **MIT License**.
+
+<!-- github-marketplace-actions -->
+### GitHub Actions Marketplace (Live CI/CD Compliance Gates)
+- [VeriSBOM EU CRA SBOM Clearance Check](https://github.com/marketplace/actions/verisbom-eu-cra-sbom-clearance-check) (verisbom-cli@v0.1.0)
+- [DMARCPulse DNS & DMARC Check](https://github.com/marketplace/actions/dmarcpulse-dns-dmarc-check) (dmarcpulse-cli@v0.1.0)
+- [EAAPulse WCAG 2.2 / EAA Pre-Audit](https://github.com/marketplace/actions/eaapulse-wcag-2-2-eaa-pre-audit) (eaapulse-cli@v0.1.0)
+- [ScriptVouch PCI 6.4.3 / 11.6.1 Checkout Gate](https://github.com/marketplace/actions/scriptvouch-pci-6-4-3-11-6-1-checkout-gate) (scriptvouch-cli@v0.1.0)
+- [SignetRoom Cryptographic Posture Check](https://github.com/marketplace/actions/signetroom-cryptographic-posture-check) (signetroom-cli@v0.1.1)
+<!-- /github-marketplace-actions -->
