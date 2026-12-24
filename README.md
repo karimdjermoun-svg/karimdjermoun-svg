@@ -81,3 +81,10 @@ Zenodo records: [DMARC Adoption Benchmark](https://zenodo.org/records/25587692) 
 ## License
 
 All CLI, GitHub Action, and MCP server repositories listed above are released under the **MIT License**. Open benchmark datasets are released under **CC BY 4.0**.
+
+### Archived Open Datasets (Zenodo DOIs, CC BY 4.0)
+- DMARCPulse (Email Auth): [`10.5281/zenodo.25587691`](https://doi.org/10.5281/zenodo.25587691)
+- EAAPulse (WCAG 2.2 / EU EAA): [`10.5281/zenodo.25587695`](https://doi.org/10.5281/zenodo.25587695)
+- VeriSBOM (OSS EU CRA Readiness): [`10.5281/zenodo.25588198`](https://doi.org/10.5281/zenodo.25588198)
+- ScriptVouch (PCI DSS 6.4.3 CSP & SRI): [`10.5281/zenodo.25588201`](https://doi.org/10.5281/zenodo.25588201)
+- SignetRoom (B2B Trust Center & security.txt): [`10.5281/zenodo.25588203`](https://doi.org/10.5281/zenodo.25588203)
