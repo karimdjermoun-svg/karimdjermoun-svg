@@ -59,3 +59,8 @@ All CLI, GitHub Action, and MCP server repositories listed above are released un
 - [ScriptVouch PCI 6.4.3 / 11.6.1 Checkout Gate](https://github.com/marketplace/actions/scriptvouch-pci-6-4-3-11-6-1-checkout-gate) (scriptvouch-cli@v0.1.0)
 - [SignetRoom Cryptographic Posture Check](https://github.com/marketplace/actions/signetroom-cryptographic-posture-check) (signetroom-cli@v0.1.1)
 <!-- /github-marketplace-actions -->
+
+### Package Managers & Open-Data Benchmarks
+- **Homebrew (macOS/Linux):** `brew tap karimdjermoun-svg/tap` ([homebrew-tap](https://github.com/karimdjermoun-svg/homebrew-tap))
+- **Scoop (Windows):** `scoop bucket add karimdjermoun-svg https://github.com/karimdjermoun-svg/scoop-bucket` ([scoop-bucket](https://github.com/karimdjermoun-svg/scoop-bucket))
+- **DMARC Benchmark (CC BY 4.0):** [dmarc-adoption-benchmark](https://github.com/karimdjermoun-svg/dmarc-adoption-benchmark)
