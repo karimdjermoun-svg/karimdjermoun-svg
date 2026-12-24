@@ -64,3 +64,5 @@ All CLI, GitHub Action, and MCP server repositories listed above are released un
 - **Homebrew (macOS/Linux):** `brew tap karimdjermoun-svg/tap` ([homebrew-tap](https://github.com/karimdjermoun-svg/homebrew-tap))
 - **Scoop (Windows):** `scoop bucket add karimdjermoun-svg https://github.com/karimdjermoun-svg/scoop-bucket` ([scoop-bucket](https://github.com/karimdjermoun-svg/scoop-bucket))
 - **DMARC Benchmark (CC BY 4.0):** [dmarc-adoption-benchmark](https://github.com/karimdjermoun-svg/dmarc-adoption-benchmark)
+- **EU EAA Accessibility Benchmark (CC BY 4.0):** [eu-eaa-accessibility-benchmark](https://github.com/karimdjermoun-svg/eu-eaa-accessibility-benchmark)
+- **AI Coding Assistant Pack (Cursor `.mdc`, `CLAUDE.md`, `AGENTS.md`, `mcp.json`):** [slaterule-agent-skills](https://github.com/karimdjermoun-svg/slaterule-agent-skills)
